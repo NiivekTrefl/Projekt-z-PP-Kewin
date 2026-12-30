@@ -8,10 +8,13 @@
 
 int main()
 {
+    //Zadelkarowanie listy, ze jest pusta no i ogolnie ze jest iksde
+    Lista *lista = NULL;
 
     while(1)
     {
-        printf("\n1 - Dodaj dostawe\n"
+        printf("\n"
+               "1 - Dodaj dostawe\n"
                "2 - Wyswietl caly rejestr\n"
                "3 - Wyszukaj po numerze\n"
                "4 - Edytuj baze / transport lub dopisz paczke\n"
@@ -27,7 +30,10 @@ int main()
            switch(wybor_menu())
         {
             case 1:
-    
+                if(!dodaj_dostawe_uzytkownik(&lista))
+                {
+                    printf("Blad podczas dodawania dostawy! Wybierz kolejna opcje z menu: ");
+                }
                 continue;
 
             case 2:
