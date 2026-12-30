@@ -2,14 +2,12 @@
 #include <stdlib.h>
 #include <string.h>
 
+#include "pomocnicze.h"
+#include "lista.h"
+#include "pliki.h"
 
 int main()
 {
-
-
-
-
-
 
     while(1)
     {
